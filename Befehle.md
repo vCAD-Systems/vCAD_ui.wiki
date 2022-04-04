@@ -17,7 +17,7 @@ Befehle:
 
 -PublicID = Die PublicID findest du im CopNet unter Strafen. `https://copnet.ch/strafen?c=` <-- Alles was danach steht ist die so genannte PublicID
 
-`/vcadadd bewerber [PublicID] [JOB]`
+`/vcadadd bewerben [PublicID] [JOB]`
 
 -PublicID = Die PublicID findest du im PC unter Bewerbungen. `https://copnet.ch/bewerben?c=` <-- Alles was danach steht ist die so genannte PublicID
 -JOB = für welches System gilt dieser link? cop, car oder medic für das jeweilige System
