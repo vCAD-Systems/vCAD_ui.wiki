@@ -5,7 +5,7 @@ Den Download Link findest du hier --> [NativeUI Download](https://github.com/Gua
 
 Um es zu Implementieren entpackst du dir den "**NativeUI**"-Ordner in dein "**resources**"-Ordner.
 
-nun gehst du in deine "server.cfg" und fügst dort **ensure NativeUI** ein
+nun gehst du in deine "server.cfg" und fügst dort "**ensure NativeUI**" ein (ohne ")
 
 # Wie Aktiviere ich nun die Funktion?
 
