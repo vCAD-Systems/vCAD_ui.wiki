@@ -1,6 +1,6 @@
 # Wie kann ich die NativeUI Funktion nutzen?
 
-Dazu muss du erstmal NativeUI runterladen und auf dein Server Implementieren.
+Dazu muss du erstmal NativeUI runterladen und auf dein Server Implementieren, wenn du dies nicht bereits schon erledigt hast.
 Den Download Link findest du hier --> [NativeUI Download](https://github.com/Guad/NativeUI)
 
 Um es zu Implementieren entpackst du dir den "**NativeUI**"-Ordner in dein "**resources**"-Ordner.
